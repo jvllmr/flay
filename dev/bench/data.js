@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795623527395,
+  "lastUpdate": 1796008920127,
   "repoUrl": "https://github.com/jvllmr/flay",
   "entries": {
     "Benchmark": [
@@ -748,6 +748,44 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.040734192936953115",
             "extra": "mean: 1.3083142536000025 sec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3feea87952b4affc3899cc73b11d9a10de5f1646",
+          "message": "chore(deps): update all pre-commit dependencies (#389)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-30T03:20:07Z",
+          "tree_id": "d75357c5fbecbf794d6b636502aa2d2d4a640903",
+          "url": "https://github.com/jvllmr/flay/commit/3feea87952b4affc3899cc73b11d9a10de5f1646"
+        },
+        "date": 1796008919655,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_integration.py::test_integration_pre_commit",
+            "value": 4.162259891349489,
+            "unit": "iter/sec",
+            "range": "stddev: 0.16201095548865174",
+            "extra": "mean: 240.25409899999772 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_integration.py::test_integration_fastapi",
+            "value": 0.7893254155381044,
+            "unit": "iter/sec",
+            "range": "stddev: 0.08131059252318422",
+            "extra": "mean: 1.2669046001999988 sec\nrounds: 5"
           }
         ]
       }
