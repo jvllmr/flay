@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796008920127,
+  "lastUpdate": 1796021213336,
   "repoUrl": "https://github.com/jvllmr/flay",
   "entries": {
     "Benchmark": [
@@ -786,6 +786,44 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.08131059252318422",
             "extra": "mean: 1.2669046001999988 sec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b9774cadb077f7be1865cc94b7f0535192f08be1",
+          "message": "chore(deps): update rust crate sha2 to v0.11.2 (#390)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-30T06:45:12Z",
+          "tree_id": "ab62fad07e52ca3539381d1269d8ca11512db69b",
+          "url": "https://github.com/jvllmr/flay/commit/b9774cadb077f7be1865cc94b7f0535192f08be1"
+        },
+        "date": 1796021212740,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_integration.py::test_integration_pre_commit",
+            "value": 4.888433659261887,
+            "unit": "iter/sec",
+            "range": "stddev: 0.06753236809566614",
+            "extra": "mean: 204.56450259999883 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_integration.py::test_integration_fastapi",
+            "value": 0.8044560549498846,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0640243263799985",
+            "extra": "mean: 1.2430759813999999 sec\nrounds: 5"
           }
         ]
       }
