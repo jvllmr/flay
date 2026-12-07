@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796021213336,
+  "lastUpdate": 1796607881739,
   "repoUrl": "https://github.com/jvllmr/flay",
   "entries": {
     "Benchmark": [
@@ -824,6 +824,44 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0640243263799985",
             "extra": "mean: 1.2430759813999999 sec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "feb7446fdcf11f18b49cb0c2f8ebabe17fec7df5",
+          "message": "chore(deps): update pre-commit hook astral-sh/uv-pre-commit to v0.13.13 (#391)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-07T01:43:13Z",
+          "tree_id": "6137a826ddd9addf40160987690496b6d7573481",
+          "url": "https://github.com/jvllmr/flay/commit/feb7446fdcf11f18b49cb0c2f8ebabe17fec7df5"
+        },
+        "date": 1796607881158,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/test_integration.py::test_integration_pre_commit",
+            "value": 4.512001634225355,
+            "unit": "iter/sec",
+            "range": "stddev: 0.07182457919745035",
+            "extra": "mean: 221.631125399999 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/test_integration.py::test_integration_fastapi",
+            "value": 0.8683990182222497,
+            "unit": "iter/sec",
+            "range": "stddev: 0.08883293333663145",
+            "extra": "mean: 1.1515443696000005 sec\nrounds: 5"
           }
         ]
       }
